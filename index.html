@@ -80,7 +80,7 @@ button:disabled{opacity:.6;cursor:default}
   <section class="vrhow">
     <h2 style="font-size:22px;margin:8px 0 6px">Walk through it in VR on Meta Quest 3S</h2>
     <ol>
-      <li>Put on the headset, open the <b>Meta Quest Browser</b> and go to <b>jagapathibanoth6-dotcom.github.io/Future-house</b>.</li>
+      <li>Put on the headset, open the <b>Meta Quest Browser</b> and go to <b>jagapathinayak.github.io/Future-house</b>.</li>
       <li>Tap the big <b>🥽 Enter VR</b> button on the model. You start outside on the driveway at real size.</li>
       <li><b>Left stick</b> walk (walk onto the stairs to climb up or down) · <b>Right stick</b> left/right to turn, push up or pull down to rise or sink (let go and you settle on the floor you are at) · Walls stop you: go through doorways, or use the stairs up to the roof terrace · Doors open by themselves as you walk up to them and close behind you · <b>Trigger</b> point at a door to open or close it yourself · <b>Y</b> open or close all doors · <b>A / B</b> next / previous room · <b>X</b> back outside.</li>
       <li>The theatre film (a 10-second old-film countdown with its own music) starts from the beginning when you walk into the theatre and stops when you leave.</li>
@@ -946,7 +946,7 @@ function startVR(){if(renderer.xr.isPresenting){renderer.xr.getSession().end();r
   {const tvv=window.__theatreVideo();tvv.play().catch(()=>{})}
   navigator.xr.requestSession('immersive-vr',{optionalFeatures:['local-floor','bounded-floor']}).then(sn=>{renderer.xr.setSession(sn);vrLabel('Exit VR');vrSay('');sn.addEventListener('end',()=>vrLabel('Enter VR'))}).catch(e=>vrSay('Could not start VR ('+e.name+'). In the Quest Browser, allow VR for this site when asked, then tap again.'))}
 function enableVR(){vrBtn.disabled=false;vrBig.hidden=false;vrLabel('Enter VR');vrBtn.onclick=startVR;vrBig.onclick=startVR}
-if(!window.isSecureContext){vrLabel('VR needs the https link');vrSay('Open https://jagapathibanoth6-dotcom.github.io/Future-house/ in the Meta Quest Browser for VR.')}
+if(!window.isSecureContext){vrLabel('VR needs the https link');vrSay('Open https://jagapathinayak.github.io/Future-house/ in the Meta Quest Browser for VR.')}
 else if(navigator.xr&&navigator.xr.isSessionSupported){navigator.xr.isSessionSupported('immersive-vr').then(ok=>{if(ok)enableVR();else{vrLabel('VR: open on a Meta Quest');vrSay('VR works in the Meta Quest Browser on the headset. On a phone or PC you can still walk around in 3D here.')}}).catch(()=>enableVR())}
 else{vrLabel('VR: open on a Meta Quest');vrSay('This browser has no VR. Open this link in the Meta Quest Browser on the headset.')}
 window.__h3d={cam,ctl,scene,renderer,G,F,show,CX,CY,PL,Yf,setCur:v=>{cur=v},SWINGS,getDoorT:()=>doorT,EL,blk:(l,x,y)=>{const o=vrLevel;vrLevel=l;const r=blockedAt(x,y);vrLevel=o;return r}};renderer.setAnimationLoop(loop);

@@ -2,8 +2,8 @@
 
 3D and VR model of our G+1 house (36′ × 40′, about 2,640 sq ft built-up), with the floor plans and budget.
 
-**Open the model:** https://jagapathibanoth6-dotcom.github.io/future-house/
-**Floor plans:** https://jagapathibanoth6-dotcom.github.io/future-house/plan.html
+**Open the model:** https://jagapathinayak.github.io/Future-house/
+**Floor plans:** https://jagapathinayak.github.io/Future-house/plan.html
 
 ## Walk through it in VR (Meta Quest 3S)
 
